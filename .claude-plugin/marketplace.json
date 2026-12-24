@@ -1,0 +1,13 @@
+{
+  "name": "loop-kit",
+  "owner": {
+    "name": "Caleb Elizondo"
+  },
+  "plugins": [
+    {
+      "name": "loop-kit",
+      "source": "./",
+      "description": "The loop: plan in slices, build complete, verify by observation, hand off cleanly. Session roles carry their own model and effort."
+    }
+  ]
+}
